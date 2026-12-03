@@ -1,6 +1,6 @@
 {
     "author": "Toni Van Remortel <toni.van.remortel@brutex.com>",
-    "description": "Check based on the Phion MIB for Barracuda CloudGen Firewall.",
+    "description": "Check based on the Phion MIB for Barracuda CloudGen Firewall. Inventory: firmware version in software > os.",
     "download_url": "https://github.com/tonivanremortel/checkmk_phion",
     "files": {
         "cmk_addons_plugins": [
@@ -9,6 +9,7 @@
             "phion/agent_based/phion_vpnusers.py",
             "phion/agent_based/phion_vpntunnels.py",
             "phion/agent_based/phion_hwsensors.py",
+            "phion/agent_based/phion_os.py",
             "phion/graphing/phion.py",
             "phion/rulesets/check_parameters.py",
             "phion/checkman/phion_firewall",
@@ -20,7 +21,7 @@
     },
     "name": "phion",
     "title": "Checkmk extension for Phion-MIB / Barracuda CloudGen Firewall",
-    "version": "2.3.8",
+    "version": "2.3.10",
     "version.min_required": "2.3.0p3",
     "version.packaged": "2.5.0",
     "version.usable_until": "2.6.0"
